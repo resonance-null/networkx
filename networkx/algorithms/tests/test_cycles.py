@@ -872,6 +872,12 @@ class TestMinimumCycleBasis:
         T.add_edge(2, 4, weight=5)
         cls.diamond_graph = T
 
+    def test_lifted_node_collision(self):
+        G = nx.cycle_graph([0, (0, 1), 2])
+        (cycle,) = nx.minimum_cycle_basis(G)
+        assert len(cycle) == 3
+        assert set(cycle) == set(G)
+
     def test_unweighted_diamond(self):
         mcb = nx.minimum_cycle_basis(self.diamond_graph)
         assert_basis_equal(mcb, [[2, 4, 1], [3, 4, 2]])
