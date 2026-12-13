@@ -1,0 +1,8 @@
+base 78192bab48d7ddd56da50d5b6e9884c19867cdd5
+NetworkX 1..5 vertices, 1099 simple graphs x 2 weight settings, 1447 bad bases, 0 exceptions
+Triangle result [[(0, 1)]]
+patch 22d721ff9863a98ca2b30e66d324cf00ceae81d6
+NetworkX 1..5 vertices, 1099 simple graphs x 2 weight settings, 0 bad bases, 0 exceptions
+Triangle result [[(0, 1), 2, 0]]
+original 5 states, length 0..3: UNSAT SAT UNSAT SAT
+tagged 6 states, length 0..3: UNSAT UNSAT UNSAT SAT

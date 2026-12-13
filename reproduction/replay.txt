@@ -1,0 +1,24 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'Lift.disjoint' does not depend on any axioms
+'Lift.characterize' depends on axioms: [propext, Quot.sound]
+'Lift.odd_iff' depends on axioms: [propext, Quot.sound]
+'Lift.lower_bound' depends on axioms: [propext, Quot.sound]
+'Lift.triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+SHA256 472c3d696d6a8e5fa01b4db8b4541eec28be1d27031cee2169ba74e7e1396cee
+leanchecker
+leanchecker-paranoid
+nanoda_bin
+axiom propext {a b : Prop} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+Checked 759 declarations with no errors
+lean4lean
+checked 649 declarations
+con-leche
+con-leche: accepted 648 declarations (--verified)
+con-ron
+con-ron: accepted 648 declarations (--verified)
+Verification completed
